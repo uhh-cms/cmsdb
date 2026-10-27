@@ -194,45 +194,45 @@ cpn.add_dataset(
     ),
 )
 
-# cpn.add_dataset(
-#     name="dy_mumu_m50toinf_2j_amcatnlo",
-#     id=15483620,
-#     processes=[procs.dy_mumu_m50toinf_2j],
-#     info=dict(
-#         nominal=DatasetInfo(
-#             keys=[
-#                 "/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v3/NANOAODSIM",  # noqa: E501
-#             ],
-#             aux={
-#                 "broken_files": [
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/afc52c71-3b68-4def-8534-06f6f4e75ad2.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/47abdfc0-9626-4942-82f3-221c6d99531e.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/2d62dc57-c119-43f3-98d4-f9de72e094ec.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/b7f78461-41ff-4ddc-8655-6a8f862d21a1.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/848fc0fa-4d12-4bdc-a2f0-5e027ef89819.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/2c8082b0-5349-43ca-8f79-ecec789a7549.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/a6f15fac-cd5f-4f56-8722-dae5e93b95b7.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/f45c01ae-d5e4-4b65-b2e2-9f834a2fe50e.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/3bd9c333-44cb-4da5-bec0-cee673c562c0.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/f65c8092-3005-4a07-a1bb-06df9704222c.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/343a5031-7e8f-4b7b-a1fb-4a071554ebf9.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/2630dd34-4de2-4c6c-9cd4-309b22f56b8a.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/3a57297c-3b4e-4f99-aa9f-37a81594eae6.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/cc621b64-de8e-4de2-9c1b-bf9e08d380bb.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/9841e879-64b6-4f3e-85ba-2bd7aa85887b.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/303afc86-5041-48aa-9c13-9723c806dfea.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/cf8d3b7c-ff8f-439f-88c4-9fe17ec0f3b9.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/4413a548-c9e2-4ebc-b73e-338be3c282e1.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/c16d916f-d52b-4c9b-9a95-b90cd1c11209.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/f7fbdad2-b59b-4946-9bf5-a9aedf8980de.root",  # noqa: E501
-#                     # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/91e00958-e35b-41d3-b9af-1cdb76e990f2.root",  # noqa: E501
-#                 ],
-#             },
-#             n_files=1739,  # 1739-21
-#             n_events=285910646,
-#         ),
-#     ),
-# )
+cpn.add_dataset(
+    name="dy_mumu_m50toinf_2j_amcatnlo",
+    id=15483620,
+    processes=[procs.dy_mumu_m50toinf_2j],
+    info=dict(
+        nominal=DatasetInfo(
+            keys=[
+                "/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v3/NANOAODSIM",  # noqa: E501
+            ],
+            aux={
+                "broken_files": [
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/afc52c71-3b68-4def-8534-06f6f4e75ad2.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/47abdfc0-9626-4942-82f3-221c6d99531e.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/2d62dc57-c119-43f3-98d4-f9de72e094ec.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/b7f78461-41ff-4ddc-8655-6a8f862d21a1.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/848fc0fa-4d12-4bdc-a2f0-5e027ef89819.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/2c8082b0-5349-43ca-8f79-ecec789a7549.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/a6f15fac-cd5f-4f56-8722-dae5e93b95b7.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/f45c01ae-d5e4-4b65-b2e2-9f834a2fe50e.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/3bd9c333-44cb-4da5-bec0-cee673c562c0.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/f65c8092-3005-4a07-a1bb-06df9704222c.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/343a5031-7e8f-4b7b-a1fb-4a071554ebf9.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/2630dd34-4de2-4c6c-9cd4-309b22f56b8a.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/3a57297c-3b4e-4f99-aa9f-37a81594eae6.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/cc621b64-de8e-4de2-9c1b-bf9e08d380bb.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/9841e879-64b6-4f3e-85ba-2bd7aa85887b.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/303afc86-5041-48aa-9c13-9723c806dfea.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/cf8d3b7c-ff8f-439f-88c4-9fe17ec0f3b9.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/4413a548-c9e2-4ebc-b73e-338be3c282e1.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/c16d916f-d52b-4c9b-9a95-b90cd1c11209.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/f7fbdad2-b59b-4946-9bf5-a9aedf8980de.root",  # noqa: E501
+                    # "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/91e00958-e35b-41d3-b9af-1cdb76e990f2.root",  # noqa: E501
+                ],
+            },
+            n_files=1739,  # 1739-21
+            n_events=285910646,
+        ),
+    ),
+)
 
 cpn.add_dataset(
     name="dy_tautau_m50toinf_0j_amcatnlo",
@@ -411,39 +411,39 @@ cpn.add_dataset(
     n_events=349_164_447,
 )
 
-# DO NOT OVERWRITE THIS DATASET ENTRY
-# skip files potentially stored on pnfs but not reported by rucio
-cpn.add_dataset(
-    name="dy_mumu_m50toinf_2j_amcatnlo",
-    id=15483620,
-    processes=[procs.dy_mumu_m50toinf_2j],
-    info={
-        "nominal": DatasetInfo(
-            keys=[
-                "/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v3/NANOAODSIM",  # noqa
-            ],
-            n_files=1_674,
-            n_events=276_486_780,
-            aux={
-                "skip_lfns": [
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/16ddaa45-3eb4-47d8-8969-909c6b5c1d35.root",   # noqa
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/1759e30d-24c5-4539-89e3-c6f849c057fa.root",   # noqa
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/1bf1e958-2c4f-45d3-82ec-be25261200b5.root",   # noqa
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/32f6c29f-0252-40d1-a77d-8a0b0b1deb20.root",   # noqa
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/3b8da05c-d2f8-44af-9d20-0fdea61c3268.root",   # noqa
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/683946db-1a40-4a65-ab64-3793105bf70f.root",   # noqa
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/7084b198-a2b1-4772-8c7c-1eb18507d9aa.root",   # noqa
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/82efc54a-a3c8-470f-a420-625b33e7220d.root",   # noqa
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/8b319bae-20d4-41ad-b8f2-b7c5560e0d48.root",   # noqa
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/912617c9-7468-44d3-9467-0fc32fb9415c.root",   # noqa
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/9ab07e80-d321-4bfd-8474-057b79f158f1.root",   # noqa
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/c535cff9-00ec-4bb2-8029-783fcc3990ff.root",   # noqa
-                    "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/e1a3b537-e844-4bfd-9e97-2f7c90d57b07.root",   # noqa
-                ],
-            },
-        ),
-    },
-)
+# # DO NOT OVERWRITE THIS DATASET ENTRY
+# # skip files potentially stored on pnfs but not reported by rucio
+# cpn.add_dataset(
+#     name="dy_mumu_m50toinf_2j_amcatnlo",
+#     id=15483620,
+#     processes=[procs.dy_mumu_m50toinf_2j],
+#     info={
+#         "nominal": DatasetInfo(
+#             keys=[
+#                 "/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v3/NANOAODSIM",  # noqa
+#             ],
+#             n_files=1_674,
+#             n_events=276_486_780,
+#             aux={
+#                 "skip_lfns": [
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/16ddaa45-3eb4-47d8-8969-909c6b5c1d35.root",   # noqa
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/1759e30d-24c5-4539-89e3-c6f849c057fa.root",   # noqa
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/1bf1e958-2c4f-45d3-82ec-be25261200b5.root",   # noqa
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/32f6c29f-0252-40d1-a77d-8a0b0b1deb20.root",   # noqa
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/3b8da05c-d2f8-44af-9d20-0fdea61c3268.root",   # noqa
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/683946db-1a40-4a65-ab64-3793105bf70f.root",   # noqa
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/7084b198-a2b1-4772-8c7c-1eb18507d9aa.root",   # noqa
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/82efc54a-a3c8-470f-a420-625b33e7220d.root",   # noqa
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/8b319bae-20d4-41ad-b8f2-b7c5560e0d48.root",   # noqa
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/912617c9-7468-44d3-9467-0fc32fb9415c.root",   # noqa
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/9ab07e80-d321-4bfd-8474-057b79f158f1.root",   # noqa
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/c535cff9-00ec-4bb2-8029-783fcc3990ff.root",   # noqa
+#                     "/store/mc/RunIII2024Summer24NanoAODv15/DYto2Mu-2Jets_Bin-2J-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/150X_mcRun3_2024_realistic_v2-v3/140000/e1a3b537-e844-4bfd-9e97-2f7c90d57b07.root",   # noqa
+#                 ],
+#             },
+#         ),
+#     },
+# )
 
 #
 # Drell-Yan, powheg
