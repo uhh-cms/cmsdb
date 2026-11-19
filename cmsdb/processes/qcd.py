@@ -124,6 +124,7 @@ qcd_flat = Process(
 #
 # QCD HT-binned
 #
+# 13.6 TeV from XSDB:https://xsecdb-xsdb-official.app.cern.ch/xsdb/?columns=67108863&currentPage=0&pageSize=10&searchQuery=DAS%3DQCD-4Jets_Bin-HT-40to70_TuneCP5_13p6TeV_madgraphMLM-pythia8  # noqa
 
 qcd_ht50to100 = qcd.add_process(
     name="qcd_ht50to100",
@@ -140,8 +141,8 @@ qcd_ht100to200 = qcd.add_process(
     xsecs={
         # https://cms.cern.ch/iCMS/jsp/db_notes/noteInfo.jsp?cmsnoteid=CMS%20AN-2019/197 (v3)
         13: Number(23610000),
-        # https://xsdb-temp.app.cern.ch/?searchQuery=DAS=QCD-4Jets_HT-100to200_TuneCP5_13p6TeV_madgraphMLM-pythia8
-        # 13.6: Number(),  # TODO
+        # https://xsecdb-xsdb-official.app.cern.ch/xsdb/?searchQuery=DAS=QCD-4Jets_HT-100to200_TuneCP5_13p6TeV_madgraphMLM-pythia8  # noqa: E501
+        13.6: Number(25400000),
     },
 )
 
@@ -196,8 +197,8 @@ qcd_ht1500to2000 = qcd.add_process(
     xsecs={
         # https://cms.cern.ch/iCMS/jsp/db_notes/noteInfo.jsp?cmsnoteid=CMS%20AN-2019/197 (v3)
         13: Number(108),
-        # https://xsdb-temp.app.cern.ch/?searchQuery=DAS=QCD-4Jets_HT-1500to2000_TuneCP5_13p6TeV_madgraphMLM-pythia8
-        13.6: Number(125.2, {"tot": 0.381}),
+        # https://xsecdb-xsdb-official.app.cern.ch/xsdb/?columns=67108863&currentPage=0&pageSize=10&searchQuery=DAS%3DQCD-4Jets_HT-1500to2000_TuneCP5_13p6TeV_madgraphMLM-pythia8  # noqa: E501
+        13.6: Number(125.2),
     },
 )
 
@@ -207,8 +208,8 @@ qcd_ht2000toinf = qcd.add_process(
     xsecs={
         # https://cms.cern.ch/iCMS/jsp/db_notes/noteInfo.jsp?cmsnoteid=CMS%20AN-2019/197 (v3)
         13: Number(22),
-        # https://xsdb-temp.app.cern.ch/?searchQuery=DAS=QCD-4Jets_HT-2000_TuneCP5_13p6TeV_madgraphMLM-pythia8
-        13.6: Number(26.49, {"tot": 0.0807}),
+        # https://xsecdb-xsdb-official.app.cern.ch/xsdb/?columns=67108863&currentPage=0&pageSize=10&searchQuery=DAS%3DQCD-4Jets_HT-2000_TuneCP5_13p6TeV_madgraphMLM-pythia8  # noqa: E501
+        13.6: Number(26.49),
     },
 )
 
@@ -260,8 +261,7 @@ qcd_ht40to70 = qcd.add_process(
     name="qcd_ht40to70",
     id=31010,
     xsecs={
-        # https://xsdb-temp.app.cern.ch/?searchQuery=DAS=QCD-4Jets_HT-40to70_TuneCP5_13p6TeV_madgraphMLM-pythia8
-        13.6: Number(311400000, {"tot": 843600}),
+        13.6: Number(312300000),
     },
 )
 
@@ -269,8 +269,7 @@ qcd_ht70to100 = qcd.add_process(
     name="qcd_ht70to100",
     id=31011,
     xsecs={
-        # https://xsdb-temp.app.cern.ch/?searchQuery=DAS=QCD-4Jets_HT-70to100_TuneCP5_13p6TeV_madgraphMLM-pythia8
-        13.6: Number(58500000, {"tot": 167400}),
+        13.6: Number(58470000),
     },
 )
 
@@ -280,8 +279,8 @@ qcd_ht200to400 = qcd.add_process(
     name="qcd_ht200to400",
     id=31012,
     xsecs={
-        # https://xsdb-temp.app.cern.ch/?searchQuery=DAS=QCD-4Jets_HT-200to400_TuneCP5_13p6TeV_madgraphMLM-pythia8
-        13.6: Number(1961000, {"tot": 5862}),
+        # https://xsecdb-xsdb-official.app.cern.ch/xsdb/?columns=67108863&currentPage=0&pageSize=10&searchQuery=DAS%3DQCD-4Jets_HT-200to400_TuneCP5_13p6TeV_madgraphMLM-pythia8  # noqa: E501
+        13.6: Number(1961000),
     },
 )
 
@@ -289,8 +288,8 @@ qcd_ht400to600 = qcd.add_process(
     name="qcd_ht400to600",
     id=31013,
     xsecs={
-        # https://xsdb-temp.app.cern.ch/?searchQuery=DAS=QCD-4Jets_HT-400to600_TuneCP5_13p6TeV_madgraphMLM-pythia8
-        13.6: Number(95620, {"tot": 289.3}),
+        # https://xsecdb-xsdb-official.app.cern.ch/xsdb/?columns=67108863&currentPage=0&pageSize=10&searchQuery=DAS%3DQCD-4Jets_HT-400to600_TuneCP5_13p6TeV_madgraphMLM-pythia8  # noqa: E501
+        13.6: Number(95620),
     },
 )
 
@@ -298,8 +297,8 @@ qcd_ht600to800 = qcd.add_process(
     name="qcd_ht600to800",
     id=31014,
     xsecs={
-        # https://xsdb-temp.app.cern.ch/?searchQuery=DAS=QCD-4Jets_HT-600to800_TuneCP5_13p6TeV_madgraphMLM-pythia8
-        13.6: Number(13540, {"tot": 41.11}),
+        # https://xsecdb-xsdb-official.app.cern.ch/xsdb/?columns=67108863&currentPage=0&pageSize=10&searchQuery=DAS%3DQCD-4Jets_HT-600to800_TuneCP5_13p6TeV_madgraphMLM-pythia8  # noqa: E501
+        13.6: Number(13540),
     },
 )
 
@@ -307,8 +306,8 @@ qcd_ht800to1000 = qcd.add_process(
     name="qcd_ht800to1000",
     id=31015,
     xsecs={
-        # https://xsdb-temp.app.cern.ch/?searchQuery=DAS=QCD-4Jets_HT-800to1000_TuneCP5_13p6TeV_madgraphMLM-pythia8
-        13.6: Number(3033, {"tot": 9.206}),
+        # https://xsecdb-xsdb-official.app.cern.ch/xsdb/?columns=67108863&currentPage=0&pageSize=10&searchQuery=DAS%3DQCD-4Jets_HT-800to1000_TuneCP5_13p6TeV_madgraphMLM-pythia8  # noqa: E501
+        13.6: Number(3033),
     },
 )
 
@@ -316,8 +315,8 @@ qcd_ht1000to1200 = qcd.add_process(
     name="qcd_ht1000to1200",
     id=31016,
     xsecs={
-        # https://xsdb-temp.app.cern.ch/?searchQuery=DAS=QCD-4Jets_HT-1000to1200_TuneCP5_13p6TeV_madgraphMLM-pythia8
-        13.6: Number(883.7, {"tot": 2.69}),
+        # https://xsecdb-xsdb-official.app.cern.ch/xsdb/?columns=67108863&currentPage=0&pageSize=10&searchQuery=DAS%3DQCD-4Jets_HT-1000to1200_TuneCP5_13p6TeV_madgraphMLM-pythia8  # noqa: E501
+        13.6: Number(883.7),
     },
 )
 
@@ -325,8 +324,8 @@ qcd_ht1200to1500 = qcd.add_process(
     name="qcd_ht1200to1500",
     id=31017,
     xsecs={
-        # https://xsdb-temp.app.cern.ch/?searchQuery=DAS=QCD-4Jets_HT-1200to1500_TuneCP5_13p6TeV_madgraphMLM-pythia8
-        13.6: Number(383.5	, {"tot": 1.168	}),
+        # https://xsecdb-xsdb-official.app.cern.ch/xsdb/?columns=67108863&currentPage=0&pageSize=10&searchQuery=DAS%3DQCD-4Jets_HT-1200to1500_TuneCP5_13p6TeV_madgraphMLM-pythia8  # noqa: E501
+        13.6: Number(383.5),
     },
 )
 
@@ -530,6 +529,7 @@ qcd_mu = qcd.add_process(
 # https://cms-gen-dev.cern.ch/xsdb/?columns=37814272&currentPage=0&pageSize=10&searchQuery=DAS%3DQCD_Pt-15To20_MuEnrichedPt5_TuneCP5_13TeV-pythia8  # noqa
 # 13.6 TeV xsecs based on datasets QCD_PT-{i}to{j}_MuEnrichedPt5_TuneCP5_13p6TeV_pythia8 (Run3Summer22)
 # https://xsdb-temp.app.cern.ch/xsdb/?columns=37814272&currentPage=0&pageSize=10&searchQuery=DAS%3DQCD_PT-15to20_MuEnrichedPt5_TuneCP5_13p6TeV_pythia8  # noqa
+# update 170-300,470-600, 1000toinf https://xsecdb-xsdb-official.app.cern.ch/xsdb/?columns=67108863&currentPage=0&pageSize=10&searchQuery=DAS%3DQCD_Bin-PT-1000_Fil-MuEnriched_TuneCP5_13p6TeV_pythia8  # noqa
 qcd_mu_pt15to20 = qcd_mu.add_process(
     name="qcd_mu_pt15to20",
     id=31101,
@@ -588,7 +588,7 @@ qcd_mu_pt170to300 = qcd_mu.add_process(
     id=31107,
     xsecs={
         13: Number(7019.0),
-        13.6: Number(7763.0, {"tot": 23.67}),
+        13.6: Number(7754.0),
     },
 )
 
@@ -606,7 +606,7 @@ qcd_mu_pt470to600 = qcd_mu.add_process(
     id=31109,
     xsecs={
         13: Number(58.86),
-        13.6: Number(68.24, {"tot": 0.2049}),
+        13.6: Number(67.67),
     },
 )
 
@@ -633,7 +633,7 @@ qcd_mu_pt1000toinf = qcd_mu.add_process(
     id=31112,
     xsecs={
         13: Number(1.08),  # NOTE: not found via XSDB, taken from an old reference
-        13.6: Number(1.323, {"tot": 0.003921}),
+        13.6: Number(1.323),
     },
 )
 
