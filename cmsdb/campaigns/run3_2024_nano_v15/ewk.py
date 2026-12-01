@@ -12,6 +12,49 @@ from order import DatasetInfo
 # Drell-Yan, amcatnlo
 #
 
+# fastsim
+cpn.add_dataset(
+    name="dy_ee_m50toinf_fastsim_amcatnlo",
+    id=15755396,
+    processes=[procs.dy_ee_m50toinf_fastsim],
+    keys=[
+        "/DYto2E-2Jets_Bin-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-FSMiniv6_FSNanov15_FS_150X_mcRun3_2024_realistic_v2-v1/NANOAODSIM",  # noqa
+    ],
+    n_files=400,
+    n_events=512_728_336,
+    tags={
+        "fastsim",
+    },
+)
+
+cpn.add_dataset(
+    name="dy_mumu_m50toinf_fastsim_amcatnlo",
+    id=15754599,
+    processes=[procs.dy_mumu_m50toinf_fastsim],
+    keys=[
+        "/DYto2Mu-2Jets_Bin-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-FSMiniv6_FSNanov15_FS_150X_mcRun3_2024_realistic_v2-v1/NANOAODSIM",  # noqa
+    ],
+    n_files=364,
+    n_events=498_854_654,
+    tags={
+        "fastsim",
+    },
+)
+
+cpn.add_dataset(
+    name="dy_tautau_m50toinf_fastsim_amcatnlo",
+    id=15754600,
+    processes=[procs.dy_tautau_m50toinf_fastsim],
+    keys=[
+        "/DYto2Tau-2Jets_Bin-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-FSMiniv6_FSNanov15_FS_150X_mcRun3_2024_realistic_v2-v1/NANOAODSIM",  # noqa
+    ],
+    n_files=362,
+    n_events=494_193_700,
+    tags={
+        "fastsim",
+    },
+)
+
 # tautau filtered, inclusive and in jet bins
 cpn.add_dataset(
     name="dy_tautau_m50toinf_amcatnlo",

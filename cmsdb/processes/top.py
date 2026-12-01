@@ -5,6 +5,8 @@ Top-related process definitions.
 """
 
 __all__ = [
+    "tt_fastsim",
+    "tt_sl_fastsim", "tt_dl_fastsim", "tt_fh_fastsim",
     "tt",
     "tt_sl", "tt_dl", "tt_fh",
     "st",
@@ -44,6 +46,49 @@ from cmsdb.util import multiply_xsecs
 # https://twiki.cern.ch/twiki/bin/view/CMS/TopMonteCarloSystematics?rev=7#mtop
 #
 
+
+tt_fastsim = Process(
+    name="tt_fastsim",
+    id=1400,
+    label=r"$t\bar{t}$ + Jets (FastSim)",
+    color=(205, 0, 9),
+    xsecs={
+        13: Number(833.9, {
+            "scale": (20.5, 30.0),
+            "pdf": 21.0,
+            "mtop": (23.2, 22.5),
+        }),
+        13.6: Number(923.6, {
+            "scale": (22.6, 33.4),
+            "pdf": 22.8,
+            "mtop": (25.4, 24.6),
+        }),
+    },
+)
+
+tt_sl_fastsim = tt_fastsim.add_process(
+    name="tt_sl_fastsim",
+    id=1410,
+    label=f"{tt_fastsim.label}, SL",
+    color=(205, 0, 9),
+    xsecs=multiply_xsecs(tt_fastsim, const.br_ww.sl),
+)
+
+tt_dl_fastsim = tt_fastsim.add_process(
+    name="tt_dl_fastsim",
+    id=1420,
+    label=f"{tt_fastsim.label}, DL",
+    color=(235, 230, 10),
+    xsecs=multiply_xsecs(tt_fastsim, const.br_ww.dl),
+)
+
+tt_fh_fastsim = tt_fastsim.add_process(
+    name="tt_fh_fastsim",
+    id=1430,
+    label=f"{tt_fastsim.label}, FH",
+    color=(255, 153, 0),
+    xsecs=multiply_xsecs(tt_fastsim, const.br_ww.fh),
+)
 
 tt = Process(
     name="tt",
