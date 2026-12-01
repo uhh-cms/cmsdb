@@ -183,19 +183,8 @@ dy_m50toinf = dy.add_process(
 dy_m50toinf_fastsim = dy_fastsim.add_process(
     name="dy_m50toinf_fastsim",
     id=59100,
-    xsecs={
-        # nnlo
-        13: Number(6077.22, {
-            "integration": 1.49,
-            "scale": 0.02j,
-            "pdf": 14.78,
-        }),
-        # nnlo
-        13.6: const.n_leps * Number(2094.2, {
-            "scale": (0.007j, 0.011j),
-            "pdf": 0.01j,
-        }),
-    },
+    # same cross sections as dy_m50toinf (copied, to not share the Number instances)
+    xsecs={ecm: xsec.copy() for ecm, xsec in dy_m50toinf.xsecs.items()},
     aux={
         "mll": (50.0, const.inf),
     },
