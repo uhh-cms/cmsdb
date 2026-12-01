@@ -278,6 +278,9 @@ from cmsdb.util import add_xsecs, DotDict, add_decay_process, add_sub_decay_proc
 # https://cds.cern.ch/record/2886099/files/LHCHWG-2024-001.pdf?version=2
 # Twiki of (currently outdated) 13.6 TeV Higgs cross sections (might be a useful source when updated):
 # https://twiki.cern.ch/twiki/bin/view/LHCPhysics/LHCHWG136TeVxsec_extrap?rev=5
+# Update the cross sections from R5: https://gitlab.cern.ch/LHCHIGGSXS/LHCHXSWG1/crosssections/-/blob/master/R5/data/Higgs_cross_sections.csv?ref_type=heads
+# All the cross sections and corresponding uncertainties are updated, except
+# ttvh both xs & uncertainty, zh_gg uncertainty
 
 # top level parameters for Higgs decay channels
 h_decay_map = DotDict.wrap({
@@ -502,16 +505,16 @@ h_ggf = h.add_process(
     id=11000,
     label=r"$H_{ggf}$",
     xsecs={
-        13: Number(4.858E+01, {
-            "pdf": 0.032j,
-            "th": (0.046j, 0.067j),
-            "th_gaussian": 0.039j,
+        13: Number(4.804E+01, {
+            "pdf": 0.0231j,
+            "th": (0.0163j, 0.0467j),
+            "th_gaussian": 0.0473j,
         }),
-        13.6: Number(52.23, {  # value for mH=125 GeV
-            "pdf": 0.032j,
-            "th": (0.046j, 0.067j),
-            "th_gaussian": 0.039,
-        }),  # TODO: only preliminary
+        13.6: Number(51.66, {  # value for mH=125 GeV
+            "pdf": 0.0236j,
+            "th": (0.0165j, 0.0465j),
+            "th_gaussian": 0.0474,
+        }),  
     },
     aux={"production_mode_parent": h},
 )
@@ -553,14 +556,14 @@ h_vbf = h.add_process(
     id=12000,
     label=r"$H_{vbf}$",
     xsecs={
-        13: Number(3.782E+00, {
-            "pdf": 0.021j,
-            "scale": (0.004j, 0.003j),
+        13: Number(3.81322648, {
+            "scale": (0.011030412j, 0.010650412j),
+            "pdf": 0.02203j,
         }),
-        13.6: Number(4.078, {  # value for mH=125 GeV
-            "scale": (0.005j, 0.003j),
-            "pdf": 0.021j,
-        }),  # TODO: only preliminary
+        13.6: Number(4.11208315, {  # value for mH=125 GeV
+            "scale": (0.0109705291j, 0.010570529j),
+            "pdf": 0.02196j,
+        }),  
     },
     aux={"production_mode_parent": h},
 )
@@ -608,14 +611,14 @@ zh = vh.add_process(
     id=14000,
     label="ZH",
     xsecs={
-        13: Number(8.839E-01, {
-            "scale": (0.038j, 0.031j),
-            "pdf": 0.016j,
+        13: Number(0.88815, {
+            "scale": (0.029756j, 0.026252j),
+            "pdf": 0.016471j,
         }),
-        13.6: Number(0.9439, {  # value for mH=125 GeV
-            "scale": (0.037j, 0.032j),
-            "pdf": 0.016j,
-        }),  # TODO: only preliminary
+        13.6: Number(0.9488, {  # value for mH=125 GeV
+            "scale": (0.0333441j, 0.0313981j),
+            "pdf": 0.016355j,
+        }),  
     },
     aux={"production_mode_parent": vh},
 )
@@ -627,14 +630,13 @@ zh_gg = vh.add_process(
         13: Number(0.1227, {
             "scale": (0.251j, 0.189j),
             "pdf": 0.019j,
+            # No dedicated ggZH uncertainties provided in R5
         }),
-        13.6: Number(0.1360, {  # value for mH=125 GeV
+        13.6: Number(0.1305, {  # value for mH=125 GeV
             "scale": (0.037j, 0.032j),
             "pdf": 0.016j,
-        }),  # TODO: only preliminary
-        # unclear if error (originally for ZH) is also applicable here.
-        # only in original presentation:
-        # https://indico.cern.ch/event/1119741/contributions/4715908/attachments/2383849/4073592/YR4_13p6_VH_update.pdf  # noqa
+        }),  
+        # No dedicated ggZH uncertainties provided in R5
     },
     label=r"$ZH_{gg}$",
     aux={"production_mode_parent": vh},
@@ -652,35 +654,32 @@ wph = wh.add_process(
     id=17000,
     label=r"$W^+H$",
     xsecs={
-        13: Number(8.400E-01, {
-            "pdf": 0.019j,
-            "scale": (0.005j, 0.007j),
+        13: Number(0.8502, {
+            "pdf": 0.01876j,
+            "scale": (0.00495j, 0.00746j),
         }),
-        13.6: Number(0.8889, {  # value for mH=125 GeV
-            "scale": (0.004j, 0.007j),
-            "pdf": 0.018j,
-        }),  # TODO: only preliminary
-        # only in original presentation:
-        # https://indico.cern.ch/event/1119741/contributions/4715908/attachments/2383849/4073592/YR4_13p6_VH_update.pdf  # noqa
+        13.6: Number(0.89954, {  # value for mH=125 GeV
+            "pdf": 0.01876j,
+            "scale": (0.00477j, 0.00739j),
+        }),  
     },
     aux={"production_mode_parent": wh},
 )
+
 
 wmh = wh.add_process(
     name="wmh",
     id=18000,
     label=r"$W^-H$",
     xsecs={
-        13: Number(5.328E-01, {
-            "pdf": 0.019j,
-            "scale": (0.005j, 0.007j),
+        13: Number(0.5328, {
+            "pdf": 0.01876j,
+            "scale": (0.00495j, 0.00746j),
         }),
-        13.6: Number(0.5677, {  # value for mH=125 GeV
-            "scale": (0.004j, 0.007j),
-            "pdf": 0.018j,
-        }),  # TODO: only preliminary
-        # only in original presentation:
-        # https://indico.cern.ch/event/1119741/contributions/4715908/attachments/2383849/4073592/YR4_13p6_VH_update.pdf  # noqa
+        13.6: Number(0.56823, {  # value for mH=125 GeV
+            "pdf": 0.01876j,
+            "scale": (0.00477j, 0.00739j),
+        }),  
     },
     aux={"production_mode_parent": wh},
 )
@@ -1352,14 +1351,14 @@ tth = h.add_process(
     id=19000,
     label=r"$t\bar{t}H$",
     xsecs={
-        13: Number(5.071E-01, {
-            "scale": (0.058j, 0.092j),
-            "pdf": 0.036j,
+        13: Number(0.5306, {
+            "scale": (0.0192353841j, 0.023769729j),
+            "pdf": 0.0286006993j,
         }),
-        13.6: Number(0.5700, {  # value for mH=125 GeV
-            "scale": (0.060j, 0.093j),
-            "pdf": 0.035j,
-        }),  # TODO: only preliminary
+        13.6: Number(0.5925, {  # value for mH=125 GeV
+            "scale": (0.016643317j, 0.022847319j),
+            "pdf": 0.0278028775j,
+        }), 
     },
     aux={"production_mode_parent": h},
 )
@@ -1402,12 +1401,14 @@ bbh = h.add_process(
     id=100000,
     label=r"$b\bar{b}H$",
     xsecs={
-        13: Number(4.880E-01, {
-            "scale_pdf": (0.202j, 0.239j),
+        13: Number(0.528, {
+            "scale_pdf": 0.0931j,
+            "pdf_alphas_mb":0.035j,
         }),
-        13.6: Number(0.5269, {  # value for mH=125 GeV
-            "scale_pdf": (0.201j, 0.240j),
-        }),  # TODO: only preliminary
+        13.6: Number(0.569, {  # value for mH=125 GeV
+            "scale_pdf": 0.0863j,
+            "pdf_alphas_mb":0.034j,
+        }),  
     },
     aux={"production_mode_parent": h},
 )
@@ -1457,14 +1458,14 @@ thw = h.add_process(
     id=140000,
     label=r"$tHW$",
     xsecs={
-        13: Number(1.517E-02, {
-            "scale": (0.049j, 0.067j),
-            "pdf": 0.063j,
+        13: Number(1.547E-02, {
+            "scale": (0.046j, 0.063j),
+            "pdf": 0.039j,
         }),
-        13.6: Number(1.720E-02, {
-            "scale": (0.024j, 0.017j),
-            "pdf": 0.022j,
-        }),  # TODO: only preliminary
+        13.6: Number(1.740E-02, {
+            "scale": (0.047j, 0.064j),
+            "pdf": 0.037j,
+        }),  
     },
     aux={"production_mode_parent": h},
 )
@@ -1475,14 +1476,14 @@ thq = h.add_process(
     id=150000,
     label=r"$tHq$",
     xsecs={
-        13: Number(7.425E-02, {
-            "scale": (0.065j, 0.149j),
-            "pdf": 0.037j,
+        13: Number(7.604E-02, {
+            "scale": (0.064j, 0.160j),
+            "pdf": 0.021j,
         }),
-        13.6: Number(8.362E-02, {  # value for mH=125 GeV
-            "scale": (0.065j, 0.148j),
-            "pdf": 0.037j,
-        }),  # TODO: only preliminary
+        13.6: Number(8.538E-02, {  # value for mH=125 GeV
+            "scale": (0.064j, 0.155j),
+            "pdf": 0.021j,
+        }),  
     },
     aux={"production_mode_parent": h},
 )
@@ -1493,14 +1494,16 @@ thb = h.add_process(
     id=160000,
     label=r"$tHb$",
     xsecs={
-        13: Number(2.879E-03, {
-            "scale": (0.024j, 0.018j),
-            "pdf": 0.022j,
+        13: Number(2.93E-03, {
+            "scale": (0.024j, 0.019j),
+            "pdf": 0.024j,
         }),
-        13.6: Number(3.068E-03, {  # value for mH=125 GeV
-            "scale": (0.024j, 0.017j),
-            "pdf": 0.022j,
-        }),  # TODO: only preliminary
+        13.6: Number(3.15E-03, {  # value for mH=125 GeV
+            "scale": (0.024j, 0.018j),
+            "pdf": 0.023j,
+        }),  
     },
     aux={"production_mode_parent": h},
 )
+
+
