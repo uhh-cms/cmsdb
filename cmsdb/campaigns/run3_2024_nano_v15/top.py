@@ -15,6 +15,60 @@ from cmsdb.campaigns.run3_2024_nano_v15 import campaign_run3_2024_nano_v15 as cp
 #
 
 cpn.add_dataset(
+    name="tt_sl_fastsim_powheg",
+    id=15754545,
+    processes=[procs.tt_sl],
+    info=dict(
+        nominal=DatasetInfo(
+            keys=[
+                "/TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8/RunIII2024Summer24NanoAODv15-FSMiniv6_FSNanov15_FS_150X_mcRun3_2024_realistic_v2-v1/NANOAODSIM",  # noqa
+            ],
+            n_files=506,
+            n_events=497_885_999,
+        ),
+    ),
+    tags={
+        "fastsim",
+    },
+)
+
+cpn.add_dataset(
+    name="tt_dl_fastsim_powheg",
+    id=15754589,
+    processes=[procs.tt_dl],
+    info=dict(
+        nominal=DatasetInfo(
+            keys=[
+                "/TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/RunIII2024Summer24NanoAODv15-FSMiniv6_FSNanov15_FS_150X_mcRun3_2024_realistic_v2-v1/NANOAODSIM",  # noqa
+            ],
+            n_files=503,
+            n_events=493_123_998,
+        ),
+    ),
+    tags={
+        "fastsim",
+    },
+)
+
+cpn.add_dataset(
+    name="tt_fh_fastsim_powheg",
+    id=15754465,
+    processes=[procs.tt_fh],
+    info=dict(
+        nominal=DatasetInfo(
+            keys=[
+                "/TTto4Q_TuneCP5_13p6TeV_powheg-pythia8/RunIII2024Summer24NanoAODv15-FSMiniv6_FSNanov15_FS_150X_mcRun3_2024_realistic_v2-v1/NANOAODSIM",  # noqa
+            ],
+            n_files=502,
+            n_events=496_292_000,
+        ),
+    ),
+    tags={
+        "fastsim",
+    },
+)
+
+cpn.add_dataset(
     name="tt_sl_powheg",
     id=15292847,
     processes=[procs.tt_sl],
