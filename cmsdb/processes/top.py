@@ -5,8 +5,6 @@ Top-related process definitions.
 """
 
 __all__ = [
-    "tt_fastsim",
-    "tt_sl_fastsim", "tt_dl_fastsim", "tt_fh_fastsim",
     "tt",
     "tt_sl", "tt_dl", "tt_fh",
     "st",
@@ -88,39 +86,6 @@ tt_fh = tt.add_process(
     label=f"{tt.label}, FH",
     color=(255, 153, 0),
     xsecs=multiply_xsecs(tt, const.br_ww.fh),
-)
-
-tt_fastsim = Process(
-    name="tt_fastsim",
-    id=1400,
-    label=r"$t\bar{t}$ + Jets (FastSim)",
-    color=(205, 0, 9),
-    # same cross sections as tt (copied, to not share the Number instances)
-    xsecs={ecm: xsec.copy() for ecm, xsec in tt.xsecs.items()},
-)
-
-tt_sl_fastsim = tt_fastsim.add_process(
-    name="tt_sl_fastsim",
-    id=1410,
-    label=f"{tt_fastsim.label}, SL",
-    color=(205, 0, 9),
-    xsecs=multiply_xsecs(tt_fastsim, const.br_ww.sl),
-)
-
-tt_dl_fastsim = tt_fastsim.add_process(
-    name="tt_dl_fastsim",
-    id=1420,
-    label=f"{tt_fastsim.label}, DL",
-    color=(235, 230, 10),
-    xsecs=multiply_xsecs(tt_fastsim, const.br_ww.dl),
-)
-
-tt_fh_fastsim = tt_fastsim.add_process(
-    name="tt_fh_fastsim",
-    id=1430,
-    label=f"{tt_fastsim.label}, FH",
-    color=(255, 153, 0),
-    xsecs=multiply_xsecs(tt_fastsim, const.br_ww.fh),
 )
 
 

@@ -41,14 +41,6 @@ __all__ = [  # noqa: F822
     "dy_tautau_m10to50", "dy_tautau_m50toinf", "dy_tautau_m50to120", "dy_tautau_m120to200", "dy_tautau_m200to400",
     "dy_tautau_m400to800", "dy_tautau_m800to1500", "dy_tautau_m1500to2500", "dy_tautau_m2500to4000",
     "dy_tautau_m4000to6000", "dy_tautau_m6000toinf",
-    "dy_fastsim",
-    "dy_m50toinf_fastsim",
-    "dy_ee_fastsim",
-    "dy_ee_m50toinf_fastsim",
-    "dy_mumu_fastsim",
-    "dy_mumu_m50toinf_fastsim",
-    "dy_tautau_fastsim",
-    "dy_tautau_m50toinf_fastsim",
     *[
         f"dy_{ll}_m50toinf_{nj}j"
         for ll in ["ee", "mumu", "tautau"]
@@ -127,12 +119,6 @@ dy = Process(
     label="Drell-Yan",
 )
 
-dy_fastsim = Process(
-    name="dy_fastsim",
-    id=59000,
-    label="Drell-Yan (FastSim)",
-)
-
 # NNLO cross section, based on:
 # https://twiki.cern.ch/twiki/bin/viewauth/CMS/StandardModelCrossSectionsat13TeV?rev=28
 # and for 13.6 TeV, based on:
@@ -175,16 +161,6 @@ dy_m50toinf = dy.add_process(
             "pdf": 0.01j,
         }),
     },
-    aux={
-        "mll": (50.0, const.inf),
-    },
-)
-
-dy_m50toinf_fastsim = dy_fastsim.add_process(
-    name="dy_m50toinf_fastsim",
-    id=59100,
-    # same cross sections as dy_m50toinf (copied, to not share the Number instances)
-    xsecs={ecm: xsec.copy() for ecm, xsec in dy_m50toinf.xsecs.items()},
     aux={
         "mll": (50.0, const.inf),
     },
@@ -848,30 +824,6 @@ dy_tautau = dy.add_process(
     },
 )
 
-dy_ee_fastsim = dy_fastsim.add_process(
-    name="dy_ee_fastsim",
-    id=59200,
-    aux={
-        "lep_id": 11,
-    },
-)
-
-dy_mumu_fastsim = dy_fastsim.add_process(
-    name="dy_mumu_fastsim",
-    id=59400,
-    aux={
-        "lep_id": 13,
-    },
-)
-
-dy_tautau_fastsim = dy_fastsim.add_process(
-    name="dy_tautau_fastsim",
-    id=59300,
-    aux={
-        "lep_id": 15,
-    },
-)
-
 # 2 e
 dy_ee_m10to50 = dy_ee.add_process(
     name="dy_ee_m10to50",
@@ -897,19 +849,6 @@ dy_ee_m50toinf = dy_ee.add_process(
     },
 )
 dy_ee_m50toinf.add_parent_process(dy_m50toinf)
-
-dy_ee_m50toinf_fastsim = dy_ee_fastsim.add_process(
-    name="dy_ee_m50toinf_fastsim",
-    id=59210,
-    xsecs={
-        13.6: dy_m50toinf.get_xsec(13.6) * get_stitched_dy_m50toinf_br("dy_ee_m50toinf*"),
-    },
-    aux={
-        "lep_id": 11,
-        "mll": (50.0, const.inf),
-    },
-)
-dy_ee_m50toinf_fastsim.add_parent_process(dy_m50toinf_fastsim)
 
 dy_ee_m50to120 = dy_ee_m50toinf.add_process(
     name="dy_ee_m50to120",
@@ -1082,19 +1021,6 @@ dy_mumu_m50toinf = dy_mumu.add_process(
 )
 dy_mumu_m50toinf.add_parent_process(dy_m50toinf)
 
-dy_mumu_m50toinf_fastsim = dy_mumu_fastsim.add_process(
-    name="dy_mumu_m50toinf_fastsim",
-    id=59410,
-    xsecs={
-        13.6: dy_m50toinf.get_xsec(13.6) * get_stitched_dy_m50toinf_br("dy_mumu_m50toinf*"),
-    },
-    aux={
-        "lep_id": 13,
-        "mll": (50.0, const.inf),
-    },
-)
-dy_mumu_m50toinf_fastsim.add_parent_process(dy_m50toinf_fastsim)
-
 dy_mumu_m50to120 = dy_mumu_m50toinf.add_process(
     name="dy_mumu_m50to120",
     id=51622,
@@ -1265,19 +1191,6 @@ dy_tautau_m50toinf = dy_tautau.add_process(
     },
 )
 dy_tautau_m50toinf.add_parent_process(dy_m50toinf)
-
-dy_tautau_m50toinf_fastsim = dy_tautau_fastsim.add_process(
-    name="dy_tautau_m50toinf_fastsim",
-    id=59310,
-    xsecs={
-        13.6: dy_m50toinf.get_xsec(13.6) * get_stitched_dy_m50toinf_br("dy_tautau_m50toinf*"),
-    },
-    aux={
-        "lep_id": 15,
-        "mll": (50.0, const.inf),
-    },
-)
-dy_tautau_m50toinf_fastsim.add_parent_process(dy_m50toinf_fastsim)
 
 dy_tautau_m50to120 = dy_tautau_m50toinf.add_process(
     name="dy_tautau_m50to120",

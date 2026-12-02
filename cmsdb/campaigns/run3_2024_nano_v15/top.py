@@ -17,7 +17,7 @@ from cmsdb.campaigns.run3_2024_nano_v15 import campaign_run3_2024_nano_v15 as cp
 cpn.add_dataset(
     name="tt_sl_fastsim_powheg",
     id=15754545,
-    processes=[procs.tt_sl_fastsim],
+    processes=[procs.tt_sl],
     info=dict(
         nominal=DatasetInfo(
             keys=[
@@ -35,7 +35,7 @@ cpn.add_dataset(
 cpn.add_dataset(
     name="tt_dl_fastsim_powheg",
     id=15754589,
-    processes=[procs.tt_dl_fastsim],
+    processes=[procs.tt_dl],
     info=dict(
         nominal=DatasetInfo(
             keys=[
@@ -53,7 +53,7 @@ cpn.add_dataset(
 cpn.add_dataset(
     name="tt_fh_fastsim_powheg",
     id=15754465,
-    processes=[procs.tt_fh_fastsim],
+    processes=[procs.tt_fh],
     info=dict(
         nominal=DatasetInfo(
             keys=[
