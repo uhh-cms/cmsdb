@@ -84,6 +84,8 @@ hh_ggf = hh.add_process(
 
 # Naming conventions, cross sections and uncertainties are based on:
 # https://gitlab.cern.ch/hh/naming-conventions
+# old recommendation : https://twiki.cern.ch/twiki/bin/view/LHCPhysics/LHCHWGHHLegacyRecommendations
+# updated recommendation from https://cds.cern.ch/record/2969777/files/LHCHWG-2026-010.pdf
 
 hh_ggf_kl1_kt1 = hh_ggf.add_process(
     name="hh_ggf_kl1_kt1",
@@ -91,13 +93,13 @@ hh_ggf_kl1_kt1 = hh_ggf.add_process(
     label=r"$HH_{ggf}^{\kappa_\lambda=1}$",
     xsecs={
         # sm values taken from summary table on twiki
-        13: 0.001 * Number(30.77, {
-            "pdf": 0.023j,
-            "scale": (0.06j, 0.23j),
+        13: 0.001 * Number(30.40, {
+            "pdf": 0.0247j,
+            "scale": (0.0725j, 0.2112j),
         }),
-        13.6: 0.001 * Number(34.13, {
-            "pdf": 0.023j,
-            "scale": (0.06j, 0.23j),
+        13.6: 0.001 * Number(33.62, {
+            "pdf": 0.0243j,
+            "scale": (0.0726j, 0.2104j),
         }),
     },
     aux={"production_mode_parent": hh_ggf},
@@ -200,6 +202,7 @@ https://xsdb-temp.app.cern.ch/xsdb/?columns=67108863&currentPage=0&pageSize=10&s
 - k-factor derived by comparing SM LO value to N3LO value from Twiki above
 - it is assumed to be constant across all other kappas and multiplied to corresponding LO values
 - uncertainties are constant and taken from the Twiki above
+- VBF numbers consistent with https://arxiv.org/pdf/2603.02764 with latest HH recommendation
 """
 
 hh_vbf_uncs_13p0 = {
