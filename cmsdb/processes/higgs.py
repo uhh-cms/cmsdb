@@ -278,7 +278,8 @@ from cmsdb.util import add_xsecs, DotDict, add_decay_process, add_sub_decay_proc
 # https://cds.cern.ch/record/2886099/files/LHCHWG-2024-001.pdf?version=2
 # Twiki of (currently outdated) 13.6 TeV Higgs cross sections (might be a useful source when updated):
 # https://twiki.cern.ch/twiki/bin/view/LHCPhysics/LHCHWG136TeVxsec_extrap?rev=5
-# Update the cross sections from R5: https://gitlab.cern.ch/LHCHIGGSXS/LHCHXSWG1/crosssections/-/blob/master/R5/data/Higgs_cross_sections.csv?ref_type=heads
+# Update the cross sections from R5:
+# https://gitlab.cern.ch/LHCHIGGSXS/LHCHXSWG1/crosssections/-/blob/master/R5/data/Higgs_cross_sections.csv?ref_type=heads
 # All the cross sections and corresponding uncertainties are updated, except
 # ttvh both xs & uncertainty, zh_gg uncertainty
 
@@ -514,7 +515,7 @@ h_ggf = h.add_process(
             "pdf": 0.0236j,
             "th": (0.0165j, 0.0465j),
             "th_gaussian": 0.0474,
-        }),  
+        }),
     },
     aux={"production_mode_parent": h},
 )
@@ -563,7 +564,7 @@ h_vbf = h.add_process(
         13.6: Number(4.11208315, {  # value for mH=125 GeV
             "scale": (0.0109705291j, 0.010570529j),
             "pdf": 0.02196j,
-        }),  
+        }),
     },
     aux={"production_mode_parent": h},
 )
@@ -618,7 +619,7 @@ zh = vh.add_process(
         13.6: Number(0.9488, {  # value for mH=125 GeV
             "scale": (0.0333441j, 0.0313981j),
             "pdf": 0.016355j,
-        }),  
+        }),
     },
     aux={"production_mode_parent": vh},
 )
@@ -635,7 +636,7 @@ zh_gg = vh.add_process(
         13.6: Number(0.1305, {  # value for mH=125 GeV
             "scale": (0.037j, 0.032j),
             "pdf": 0.016j,
-        }),  
+        }),
         # No dedicated ggZH uncertainties provided in R5
     },
     label=r"$ZH_{gg}$",
@@ -661,7 +662,7 @@ wph = wh.add_process(
         13.6: Number(0.89954, {  # value for mH=125 GeV
             "pdf": 0.01876j,
             "scale": (0.00477j, 0.00739j),
-        }),  
+        }),
     },
     aux={"production_mode_parent": wh},
 )
@@ -679,7 +680,7 @@ wmh = wh.add_process(
         13.6: Number(0.56823, {  # value for mH=125 GeV
             "pdf": 0.01876j,
             "scale": (0.00477j, 0.00739j),
-        }),  
+        }),
     },
     aux={"production_mode_parent": wh},
 )
@@ -1358,7 +1359,7 @@ tth = h.add_process(
         13.6: Number(0.5925, {  # value for mH=125 GeV
             "scale": (0.016643317j, 0.022847319j),
             "pdf": 0.0278028775j,
-        }), 
+        }),
     },
     aux={"production_mode_parent": h},
 )
@@ -1403,12 +1404,12 @@ bbh = h.add_process(
     xsecs={
         13: Number(0.528, {
             "scale_pdf": 0.0931j,
-            "pdf_alphas_mb":0.035j,
+            "pdf_alphas_mb": 0.035j,
         }),
         13.6: Number(0.569, {  # value for mH=125 GeV
             "scale_pdf": 0.0863j,
-            "pdf_alphas_mb":0.034j,
-        }),  
+            "pdf_alphas_mb": 0.034j,
+        }),
     },
     aux={"production_mode_parent": h},
 )
@@ -1465,7 +1466,7 @@ thw = h.add_process(
         13.6: Number(1.740E-02, {
             "scale": (0.047j, 0.064j),
             "pdf": 0.037j,
-        }),  
+        }),
     },
     aux={"production_mode_parent": h},
 )
@@ -1483,7 +1484,7 @@ thq = h.add_process(
         13.6: Number(8.538E-02, {  # value for mH=125 GeV
             "scale": (0.064j, 0.155j),
             "pdf": 0.021j,
-        }),  
+        }),
     },
     aux={"production_mode_parent": h},
 )
@@ -1501,9 +1502,7 @@ thb = h.add_process(
         13.6: Number(3.15E-03, {  # value for mH=125 GeV
             "scale": (0.024j, 0.018j),
             "pdf": 0.023j,
-        }),  
+        }),
     },
     aux={"production_mode_parent": h},
 )
-
-
