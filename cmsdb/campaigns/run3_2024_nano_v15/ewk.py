@@ -900,7 +900,7 @@ cpn.add_dataset(
     n_events=4_800_000,
 )
 
-# further ww decay modes
+# qqWW decay modes (Powheg NLO)
 cpn.add_dataset(
     name="ww_dl_powheg",
     id=15304453,
@@ -934,11 +934,11 @@ cpn.add_dataset(
     n_events=151_214_029,
 )
 
-# further ww decay modes with specific leptons
+# ggWW dilepton decay modes (MCFM LO)
 cpn.add_dataset(
-    name="ww_wenu_wenu_pythia",
+    name="ggww_wenu_wenu_mcfm",
     id=15349213,
-    processes=[procs.ww_wenu_wenu],
+    processes=[procs.ggww_wenu_wenu],
     keys=[
         "/GluGluWWto2E2Nu_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
     ],
@@ -947,9 +947,9 @@ cpn.add_dataset(
 )
 
 cpn.add_dataset(
-    name="ww_wenu_wmnu_pythia",
+    name="ggww_wenu_wmnu_mcfm",
     id=15350676,
-    processes=[procs.ww_wenu_wmnu],
+    processes=[procs.ggww_wenu_wmnu],
     keys=[
         "/GluGluWWtoENuMuNu_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
         "/GluGluWWtoMuNuENu_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
@@ -959,9 +959,9 @@ cpn.add_dataset(
 )
 
 cpn.add_dataset(
-    name="ww_wenu_wtnu_pythia",
+    name="ggww_wenu_wtnu_mcfm",
     id=15348543,
-    processes=[procs.ww_wenu_wtnu],
+    processes=[procs.ggww_wenu_wtnu],
     keys=[
         "/GluGluWWtoENuTauNu_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
         "/GluGluWWtoTauNuENu_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
@@ -971,9 +971,9 @@ cpn.add_dataset(
 )
 
 cpn.add_dataset(
-    name="ww_wmnu_wmnu_pythia",
+    name="ggww_wmnu_wmnu_mcfm",
     id=15349364,
-    processes=[procs.ww_wmnu_wmnu],
+    processes=[procs.ggww_wmnu_wmnu],
     keys=[
         "/GluGluWWto2Mu2Nu_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
     ],
@@ -982,9 +982,9 @@ cpn.add_dataset(
 )
 
 cpn.add_dataset(
-    name="ww_wmnu_wtnu_pythia",
+    name="ggww_wmnu_wtnu_mcfm",
     id=15349359,
-    processes=[procs.ww_wmnu_wtnu],
+    processes=[procs.ggww_wmnu_wtnu],
     keys=[
         "/GluGluWWtoMuNuTauNu_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
         "/GluGluWWtoTauNuMuNu_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
@@ -994,14 +994,26 @@ cpn.add_dataset(
 )
 
 cpn.add_dataset(
-    name="ww_wtnu_wtnu_pythia",
+    name="ggww_wtnu_wtnu_mcfm",
     id=15349363,
-    processes=[procs.ww_wtnu_wtnu],
+    processes=[procs.ggww_wtnu_wtnu],
     keys=[
         "/GluGluWWto2Tau2Nu_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
     ],
     n_files=35,
     n_events=1_999_273,
+)
+
+# same-sign WW
+cpn.add_dataset(
+    name="ww_ss_2j_madgraph",
+    id=15515111,
+    processes=[procs.ww_ss_2j],
+    keys=[
+        "/WpWpJJ-EWK-QCD_TuneCP5_13p6TeV_madgraph-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa
+    ],
+    n_files=17,
+    n_events=243_119,
 )
 
 # further wz decay modes
@@ -1107,9 +1119,9 @@ cpn.add_dataset(
 
 # further zz decay modes with specific leptons
 cpn.add_dataset(
-    name="zz_zee_zee_pythia",
+    name="ggzz_zee_zee_mcfm",
     id=15415633,
-    processes=[procs.zz_zee_zee],
+    processes=[procs.ggzz_zee_zee],
     keys=[
         "/GluGlu2Zto4E_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
     ],
@@ -1118,9 +1130,9 @@ cpn.add_dataset(
 )
 
 cpn.add_dataset(
-    name="zz_zee_zmm_pythia",
+    name="ggzz_zee_zmm_mcfm",
     id=15415905,
-    processes=[procs.zz_zee_zmm],
+    processes=[procs.ggzz_zee_zmm],
     keys=[
         "/GluGlu2Zto2E2Mu_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
     ],
@@ -1129,9 +1141,9 @@ cpn.add_dataset(
 )
 
 cpn.add_dataset(
-    name="zz_zee_ztt_pythia",
+    name="ggzz_zee_ztt_mcfm",
     id=15414868,
-    processes=[procs.zz_zee_ztt],
+    processes=[procs.ggzz_zee_ztt],
     keys=[
         "/GluGlu2Zto2E2Tau_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
     ],
@@ -1140,9 +1152,9 @@ cpn.add_dataset(
 )
 
 cpn.add_dataset(
-    name="zz_zmm_zmm_pythia",
+    name="ggzz_zmm_zmm_mcfm",
     id=15415766,
-    processes=[procs.zz_zmm_zmm],
+    processes=[procs.ggzz_zmm_zmm],
     keys=[
         "/GluGlu2Zto4Mu_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
     ],
@@ -1151,9 +1163,9 @@ cpn.add_dataset(
 )
 
 cpn.add_dataset(
-    name="zz_zmm_ztt_pythia",
+    name="ggzz_zmm_ztt_mcfm",
     id=15415743,
-    processes=[procs.zz_zmm_ztt],
+    processes=[procs.ggzz_zmm_ztt],
     keys=[
         "/GluGlu2Zto2Mu2Tau_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
     ],
@@ -1162,9 +1174,9 @@ cpn.add_dataset(
 )
 
 cpn.add_dataset(
-    name="zz_ztt_ztt_pythia",
+    name="ggzz_ztt_ztt_mcfm",
     id=15415794,
-    processes=[procs.zz_ztt_ztt],
+    processes=[procs.ggzz_ztt_ztt],
     keys=[
         "/GluGlu2Zto4Tau_TuneCP5_13p6TeV_mcfm-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa: E501
     ],
@@ -1185,6 +1197,91 @@ cpn.add_dataset(
     ],
     n_files=39,
     n_events=2_800_000,
+)
+
+#
+# V + gamma
+#
+
+cpn.add_dataset(
+    name="wg_wlnu_amcatnlo",
+    id=15467536,
+    processes=[procs.wg_wlnu],
+    keys=[
+        "/WGtoLNuG-1Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa
+    ],
+    n_files=2_424,
+    n_events=445_891_677,
+)
+
+#
+# DY + photon (Zγ) — 2024 uses Bin- convention with open PTG thresholds
+#
+
+cpn.add_dataset(
+    name="dyg_m50toinf_amcatnlo",
+    id=15462713,
+    processes=[procs.dyg_m50toinf],
+    keys=[
+        "/DYGto2LG-1Jets_Bin-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa
+    ],
+    n_files=1_527,
+    n_events=263_214_524,
+)
+
+cpn.add_dataset(
+    name="dyg_m50toinf_ptg100toinf_amcatnlo",
+    id=15463184,
+    processes=[procs.dyg_m50toinf_ptg100toinf],
+    keys=[
+        "/DYGto2LG-1Jets_Bin-MLL-50-PTG-100_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa
+    ],
+    n_files=301,
+    n_events=27_365_714,
+)
+
+cpn.add_dataset(
+    name="dyg_m50toinf_ptg200toinf_amcatnlo",
+    id=15463372,
+    processes=[procs.dyg_m50toinf_ptg200toinf],
+    keys=[
+        "/DYGto2LG-1Jets_Bin-MLL-50-PTG-200_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa
+    ],
+    n_files=207,
+    n_events=21_252_950,
+)
+
+cpn.add_dataset(
+    name="dyg_m50toinf_ptg400toinf_amcatnlo",
+    id=15463178,
+    processes=[procs.dyg_m50toinf_ptg400toinf],
+    keys=[
+        "/DYGto2LG-1Jets_Bin-MLL-50-PTG-400_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa
+    ],
+    n_files=236,
+    n_events=17_944_020,
+)
+
+cpn.add_dataset(
+    name="dyg_m50toinf_ptg600toinf_amcatnlo",
+    id=15463007,
+    processes=[procs.dyg_m50toinf_ptg600toinf],
+    keys=[
+        "/DYGto2LG-1Jets_Bin-MLL-50-PTG-600_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa
+    ],
+    n_files=253,
+    n_events=20_717_390,
+)
+
+cpn.add_dataset(
+    name="dyg_m4to50_amcatnlo",
+    id=15463162,
+    processes=[procs.dyg_m4to50],
+    keys=[
+        "/DYGto2LG-1Jets_Bin-MLL-4to50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24NanoAODv15-150X_mcRun3_2024_realistic_v2-v2/NANOAODSIM",  # noqa
+    ],
+    n_files=1_437,
+    n_events=250_363_098,
 )
 
 #
